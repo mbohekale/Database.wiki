@@ -3,4 +3,4 @@ Welcome to the Database wiki!
 1. open NetBeans IDE
 2.Go to Java Db
 3. right click on Db and select properties.
-4.[link for Derby Db](https://netbeans.org/kb/docs/ide/java-db.html)  
+[link for Derby Db](https://netbeans.org/kb/docs/ide/java-db.html)  
